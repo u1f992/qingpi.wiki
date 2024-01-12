@@ -32,7 +32,7 @@ Qingpiの取り付けには、フレキシブル基板のはんだ付けと筐�
 
 ![](https://github.com/U-1F992/qingpi/blob/main/doc/installation_guide/xl_shell_2.jpg.svg)
 
-詰め物と3.5mmコネクタ、側面およびバッテリーカバーにあけた穴で、基板がぐらつかないように支えるイメージです。
+詰め物と3.5mmジャック、側面およびバッテリーカバーにあけた穴で、基板がぐらつかないように支えるイメージです。
 
 ![](https://github.com/U-1F992/qingpi/blob/main/doc/installation_guide/xl_figure_2.svg)
 
